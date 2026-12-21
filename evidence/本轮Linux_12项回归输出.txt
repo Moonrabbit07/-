@@ -1,0 +1,19 @@
+编译：gcc -std=c17 -O2 -Wall -Wextra -Wpedantic -Werror -D__USE_MINGW_ANSI_STDIO=1 main.c graph.c shortest_path.c matching.c euler.c verify.c -o postal.exe
+编译通过，无警告。
+
+用例                          期望码  实际码  期望追加  实际追加  期望代价  实际代价  独立核验  结论
+--------------------------------------------------------------------------------------------------------
+original.txt                    0       0        10        10        52        52        通过  通过
+triangle.txt                    0       0         0         0         9         9        通过  通过
+square_even.txt                 0       0         0         0        10        10        通过  通过
+chain.txt                       0       0         5         5        10        10        通过  通过
+four_odd.txt                    0       0         2         2        20        20        通过  通过
+disconnected.txt                2       2         -         -         -         -         -  通过
+m1_duplicate.txt                1       1         -         -         -         -         -  通过
+m1_self_loop.txt                1       1         -         -         -         -         -  通过
+m1_zero_weight.txt              1       1         -         -         -         -         -  通过
+m1_weight_over_1000.txt         1       1         -         -         -         -         -  通过
+m1_invalid_vertex.txt           1       1         -         -         -         -         -  通过
+bad_n.txt                       1       1         -         -         -         -         -  通过
+--------------------------------------------------------------------------------------------------------
+合计：12 / 12 通过

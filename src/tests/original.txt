@@ -1,0 +1,17 @@
+12 16
+D E 3
+E F 2
+F I 3
+D C 4
+E G 4
+F H 2
+I J 2
+L K 3
+C G 3
+H J 3
+C B 1
+G A 1
+H L 3
+J K 3
+B A 3
+A L 2
